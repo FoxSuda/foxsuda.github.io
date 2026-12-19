@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Dialmere · Support &amp; privacy / Підтримка й конфіденційність</title>
+<style>
+:root{color-scheme:light dark;--bg:#f8f8f3;--ink:#192e35;--muted:#556568;--line:#cdd7d2;--link:#006658;--accent:#db6841}
+@media(prefers-color-scheme:dark){:root{--bg:#121e24;--ink:#edf5f1;--muted:#aec4c0;--line:#344954;--link:#7de5cb;--accent:#ff9a72}}
+*{box-sizing:border-box}body{margin:0 auto;padding:0 6% 5rem;max-width:1050px;color:var(--ink);background:var(--bg);font:17px/1.6 system-ui,sans-serif}
+header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem}header,footer{padding:1.4rem 0;justify-content:space-between;border-bottom:1px solid var(--line)}
+header strong{display:flex;align-items:center;gap:.7rem;font-size:1.35rem}svg{color:var(--link)}
+a{color:var(--link);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+h1{font-size:clamp(2rem,6vw,4rem);letter-spacing:-.05em;line-height:1.1;margin:3.5rem 0 1.4rem;max-width:21ch}
+h2{font-size:1.8rem;letter-spacing:-.03em;line-height:1.2;margin:.3rem 0 .8rem}h3{margin:1.5rem 0 .3rem;font-size:1.12rem}h3:first-child{margin-top:0}
+p{margin:.4rem 0 1rem}small,footer{color:var(--muted);font-size:.9rem}code{font-size:.92em;overflow-wrap:anywhere}
+section{margin-top:2.4rem;border-top:1px solid var(--line);padding-top:2rem;display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,2.3fr);gap:1.6rem}
+article{padding:1rem 0 2.5rem}article+article{border-top:3px solid var(--accent)}ol{padding-left:1.4rem;margin:0}li{margin-bottom:.8rem}li::marker{color:var(--link);font-weight:bold}
+@media(max-width:700px){section{grid-template-columns:1fr;gap:.8rem}h1{margin-top:2rem}}
+</style>
+</head>
+<body id="top">
+<header>
+<strong><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="18" cy="18" r="15"/><path d="M18 7v11l8 4" stroke-linecap="round"/><circle cx="18" cy="18" r="3" fill="var(--accent)" stroke="none"/></svg>Dialmere</strong>
+<nav aria-label="Language"><a href="#en">English</a><a href="#uk" lang="uk">Українська</a></nav>
+</header>
+<main>
+<article id="en">
+<h1>World Clock &amp; Desktop Widgets</h1>
+<nav aria-label="Sections"><a href="#support">Support</a><a href="#privacy">Privacy policy</a><a href="#contact">Contact FoxSuda</a></nav>
+<section id="support">
+<h2>Support</h2>
+<div>
+<ol>
+<li>Open Dialmere, add a widget and choose a city or your local time. For a world clock, select the cities you want to compare.</li>
+<li>Move the widget into place and save your layout. If a locked widget ignores clicks, reopen Dialmere from the Windows notification area and change its settings.</li>
+<li>Keep Dialmere running for alarms and timers. A sleeping or powered-off PC may miss alerts. Windows controls whether Dialmere starts at sign-in.</li>
+<li>For forecasts, choose a city and enable online weather after reading the terms below. A cached forecast can appear when offline. Updates are spaced at least three hours apart per city.</li>
+</ol>
+<p>For help, include the app version, Windows version and steps to reproduce the issue. Remove private notes and task names from screenshots and exports.</p>
+</div>
+</section>
+<section id="privacy">
+<div><h2>Privacy policy</h2><small>19 December 2026</small></div>
+<div>
+<h3>What stays on your PC</h3>
+<p>Dialmere requires no developer account. FoxSuda includes no advertising, analytics or tracking SDKs. The app saves widget positions, monitor identifiers, appearance, city choices, alarms, timers, notes, checklists, saved layouts and preferences locally. It does not send this workspace to FoxSuda.</p>
+<p>The system widget reads Windows CPU, memory, disk capacity, available GPU counters and network byte totals to display local statistics. These readings stay on the device.</p>
+<h3>Files, exports and deletion</h3>
+<p>Dialmere keeps <code>workspace.json</code>, a previous copy <code>workspace.json.bak</code> and any forecast cache under <code>%LOCALAPPDATA%\FoxSuda\Dialmere</code>. Windows may redirect these files into private package storage. Saved data remains until replaced or removed.</p>
+<p>Layout exports are readable JSON files and can include note text, tasks, alarms and display information. Review the file before sharing. Files saved in a synced folder follow that service’s settings.</p>
+<p>To remove all local data, exit Dialmere completely and delete its data folder, or use Windows app reset where available. This also removes saved layouts and backups. Delete exported files and any synced copies separately. To clear only forecasts, remove the <code>Weather</code> subfolder while Dialmere is closed.</p>
+<h3>Optional weather</h3>
+<p>Online weather is off by default. When enabled, Dialmere requests forecasts directly from MET Norway over HTTPS. MET Norway receives the app identifier, your IP address and the selected city coordinates to at most four decimal places. It logs requests in Norway. Dialmere does not use GPS. Turn off online weather to stop new requests. This leaves local cached data intact.</p>
+<p>Read the <a href="https://api.met.no/doc/TermsOfService">MET Norway terms and privacy information</a> before enabling weather. Forecasts from <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation">MET Norway</a> are adapted for local dates, temperatures and translated conditions under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<h3>Microsoft Store and support</h3>
+<p>Windows manages optional startup at sign-in. The Store edition uses Microsoft’s license status. Microsoft handles purchases, licensing and platform services under its <a href="https://privacy.microsoft.com/en-us/privacystatement">privacy statement</a>.</p>
+<p>If you contact FoxSuda, the information you choose to share is used to respond to your request. To ask about or request deletion of correspondence, use the publisher contact below. GitHub Pages logs visitors’ IP addresses for security under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+</div>
+</section>
+</article>
+<article id="uk" lang="uk">
+<h1>Світовий годинник і віджети робочого столу</h1>
+<nav aria-label="Розділи"><a href="#support-uk">Підтримка</a><a href="#privacy-uk">Політика конфіденційності</a><a href="#contact">Зв’язатися з FoxSuda</a></nav>
+<section id="support-uk">
+<h2>Підтримка</h2>
+<div>
+<ol>
+<li>Відкрийте Dialmere, додайте віджет і виберіть місто або місцевий час. Для світового годинника виберіть міста, час у яких хочете порівняти.</li>
+<li>Перемістіть віджет у потрібне місце та збережіть макет. Якщо заблокований віджет не реагує на натискання, відкрийте Dialmere через область сповіщень Windows і змініть його налаштування.</li>
+<li>Для роботи будильників і таймерів залиште Dialmere запущеним. Якщо комп’ютер спить або вимкнений, ви можете пропустити сигнал. Автозапуском під час входу керує Windows.</li>
+<li>Щоб отримувати прогноз, виберіть місто, прочитайте умови нижче та ввімкніть оновлення погоди через інтернет. Без мережі може відображатися збережений прогноз. Між запитами для одного міста минає щонайменше три години.</li>
+</ol>
+<p>Звертаючись по допомогу, укажіть версії застосунку та Windows і опишіть, як відтворити проблему. Приберіть особисті нотатки й назви завдань зі знімків екрана та експортованих файлів.</p>
+</div>
+</section>
+<section id="privacy-uk">
+<div><h2>Політика конфіденційності</h2><small>19 грудня 2026 року</small></div>
+<div>
+<h3>Що залишається на комп’ютері</h3>
+<p>Для Dialmere не потрібен обліковий запис розробника. FoxSuda не використовує в застосунку рекламу, аналітику чи засоби відстеження. Розташування віджетів, ідентифікатори моніторів, оформлення, міста, будильники, таймери, нотатки, списки завдань, макети й налаштування зберігаються локально. Застосунок не передає їх FoxSuda.</p>
+<p>Системний віджет зчитує показники процесора, пам’яті, заповнення диска, доступні лічильники графічного процесора та обсяги мережевого трафіку у Windows. Ці дані залишаються на пристрої.</p>
+<h3>Файли, експорт і видалення</h3>
+<p>Dialmere зберігає <code>workspace.json</code>, попередню копію <code>workspace.json.bak</code> і кеш прогнозів у папці <code>%LOCALAPPDATA%\FoxSuda\Dialmere</code>. Windows може перенаправити ці файли до окремого сховища пакета. Дані залишаються до заміни або видалення.</p>
+<p>Експортований макет — це відкритий для читання файл JSON, який може містити текст нотаток, завдання, будильники та відомості про екран. Перевірте вміст перед передаванням. Якщо папка синхронізується, діють налаштування відповідної служби.</p>
+<p>Щоб видалити всі локальні дані, повністю закрийте Dialmere і видаліть папку даних або скористайтеся скиданням застосунку у Windows, якщо воно доступне. Це також видалить макети й резервну копію. Експортовані файли та синхронізовані копії видаліть окремо. Щоб очистити лише прогнози, закрийте Dialmere і видаліть підпапку <code>Weather</code>.</p>
+<h3>Погода за бажанням</h3>
+<p>За замовчуванням оновлення погоди через інтернет вимкнене. Після ввімкнення Dialmere запитує прогноз безпосередньо в MET Norway через HTTPS. Служба отримує ідентифікатор застосунку, вашу IP-адресу та координати вибраного міста з точністю до чотирьох знаків після коми. Журнали запитів зберігаються в Норвегії. Dialmere не використовує GPS. Вимкніть оновлення погоди, щоб припинити нові запити. Локальний кеш залишиться на пристрої.</p>
+<p>Перед увімкненням прочитайте <a href="https://api.met.no/doc/TermsOfService">умови та інформацію про конфіденційність MET Norway</a>. Прогнози <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation">MET Norway</a> адаптовано для місцевих дат, температур і перекладених описів погоди за ліцензією <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<h3>Microsoft Store і підтримка</h3>
+<p>Windows керує необов’язковим автозапуском. Версія з Microsoft Store отримує стан ліцензії від Microsoft. Покупки, ліцензування та служби платформи регулює <a href="https://privacy.microsoft.com/uk-ua/privacystatement">декларація про конфіденційність Microsoft</a>.</p>
+<p>FoxSuda використовує відомості, які ви надаєте службі підтримки, щоб відповісти на звернення. З питаннями про листування або запитом на його видалення зверніться до видавця нижче. GitHub Pages реєструє IP-адреси відвідувачів із міркувань безпеки відповідно до <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">політики конфіденційності GitHub</a>.</p>
+</div>
+</section>
+</article>
+</main>
+<footer id="contact">
+<a href="mailto:kote0085@gmail.com">FoxSuda · kote0085@gmail.com</a>
+<a href="#top">↑ Top / <span lang="uk">Угору</span></a>
+</footer>
+</body>
+</html>
+
